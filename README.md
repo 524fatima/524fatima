@@ -83,7 +83,7 @@ Accessibility-focused mobile platform that streams live venue audio directly to 
 **Technologies**
 
 Kotlin • Swift • Node.js • TypeScript • Real-Time Audio Streaming
-
+https://github.com/souzenkhan/Say-What
 ---
 
 ## 🧠 RNA Sequencing Disease Classification
