@@ -79,11 +79,12 @@ I enjoy solving real-world problems through technology and am always looking for
 ## 🎧 Say What?
 
 Accessibility-focused mobile platform that streams live venue audio directly to smartphones, enabling individuals with hearing impairments to listen using Bluetooth hearing aids, headphones, or phone speakers.
+https://github.com/souzenkhan/Say-What
 
 **Technologies**
 
 Kotlin • Swift • Node.js • TypeScript • Real-Time Audio Streaming
-https://github.com/souzenkhan/Say-What
+
 ---
 
 ## 🧠 RNA Sequencing Disease Classification
